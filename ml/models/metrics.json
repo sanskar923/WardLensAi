@@ -1,0 +1,57 @@
+{
+  "engine_a_grievance_nlp": {
+    "train_samples": 3351,
+    "holdout_samples": 614,
+    "holdout_accuracy": 0.8013,
+    "holdout_macro_f1": 0.785,
+    "holdout_weighted_f1": 0.7756,
+    "holdout_valid_acceptance_rate": 1.0,
+    "unseen_ood_rejection_rate": 0.9556,
+    "model_path": "ml\\models\\grievance_nlp_model.joblib"
+  },
+  "engine_b_media_forensics": {
+    "forensics_test_accuracy": 0.9103,
+    "forensics_test_f1": 0.8948,
+    "forensics_roc_auc": 0.9752,
+    "civic_real_false_positive_fake_rate": 0.0,
+    "civic_relevance_test_accuracy": 0.9136,
+    "civic_relevance_test_f1": 0.9058,
+    "civic_relevance_roc_auc": 0.9655,
+    "model_path": "ml\\models\\media_forensics_model.joblib"
+  },
+  "engine_b_civic_vision_classifier": {
+    "raw_class_counts": {
+      "road_pothole": 450,
+      "water_leak": 165,
+      "fire_electrical": 400,
+      "garbage": 400,
+      "irrelevant": 440
+    },
+    "train_samples_balanced": 1900,
+    "validation_samples": 371,
+    "validation_accuracy": 0.9757,
+    "validation_macro_f1": 0.9745,
+    "validation_weighted_f1": 0.9758,
+    "classes": [
+      "fire_electrical",
+      "garbage",
+      "irrelevant",
+      "road_pothole",
+      "water_leak"
+    ],
+    "model_path": "ml\\models\\civic_vision_classifier.joblib"
+  },
+  "engine_c_resolution_verifier": {
+    "surface_test_accuracy": 0.8978,
+    "surface_test_precision": 0.8714,
+    "surface_test_recall": 0.9242,
+    "surface_test_f1": 0.8971,
+    "surface_roc_auc": 0.9602,
+    "pairwise_verification": {
+      "repaired_pass_rate": 0.9333,
+      "unfixed_reject_rate": 1.0,
+      "unrelated_reject_rate": 1.0
+    },
+    "model_path": "ml\\models\\resolution_verifier_model.joblib"
+  }
+}

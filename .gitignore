@@ -1,0 +1,29 @@
+# Raw Kaggle image datasets & archives
+ml/raw_kaggle/cifake/
+ml/raw_kaggle/civic_infra/
+ml/raw_kaggle/civic_categories/
+*.zip
+
+# Virtual environments, Python cache, secrets & runtime uploads
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+uploads/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep trained ML artifacts tracked
+!ml/models/
+!ml/models/*.joblib
+!ml/models/*.json
+
+# Reference frontend template folder (excluded from git)
+frontend/template_ref/
